@@ -387,6 +387,11 @@
   margin-top: -12px;
 }
 
+.container .contents .message {
+  width: 100%;
+  text-align: center;
+  color: #ab2102;
+}
 
 .loading-overlay {
   position: fixed;

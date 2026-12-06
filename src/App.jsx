@@ -102,7 +102,7 @@ function App() {
       )}
       <Header setOpenForm={setOpenForm} />
       <div className="contents">
-        {books ? (
+        {books.length>0 ? (
           books.map((book) => (
             <BookCard
               key={book.id}
@@ -112,7 +112,7 @@ function App() {
             />
           ))
         ) : (
-          <h3>Details not available</h3>
+          <h3 className="message"><i>Details not available</i></h3>
         )}
       </div>
       <Toaster position="top-right" reverseOrder={false} />
