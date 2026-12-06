@@ -1,0 +1,459 @@
+.header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  background-color: #fff;
+  padding: 0 20px;
+  border: 1px solid #dedcdc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.header .left {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.header .left img {
+  width: 100px;
+}
+
+.header .left h1 {
+  font-family: "Nunito", sans-serif !important;
+}
+
+.header .add-btn {
+  background-color: #FE3406;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 15px;
+  transition: 0.3s;
+}
+
+.header .add-btn:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+}
+
+.container .contents {
+  position: relative;
+  width: 100%;
+  min-height: 84.5vh;
+  isolation: isolate;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+
+
+.container .contents::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url('assets/v_logo.png') no-repeat;
+  background-size: cover;
+  opacity: 0.1;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.container .contents .card {
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.338);
+  backdrop-filter: blur(8px);
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+  height: fit-content;
+  flex: 0 0 calc((100% - 20px) / 3);
+  min-width: 0;
+}
+
+.card .card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.card .card-head h2 {
+  font-size: 22px;
+  color: #1e293b;
+  margin: 0;
+}
+
+/* Field set */
+.card .field-set {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  min-height: 45px;
+  margin-top: 15px;
+  margin-bottom: 18px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  background-color: #f8fafc;
+  box-sizing: border-box;
+  overflow: visible;
+  transition: all 0.2s ease;
+}
+
+.card .field-set > label {
+  position: absolute;
+  top: -9px;
+  left: 12px;
+  padding: 0 6px;
+  background-color: #f8fafc;
+  font-size: 12px;
+  font-weight: 600;
+  color: #475569;
+  line-height: 16px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.card .field-set .icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 0 0 44px;
+  color: #64748b;
+  font-size: 16px;
+  border-right: 1px solid #cbd5e1;
+  border-radius: 6px 0 0 6px;
+  background-color: transparent;
+}
+
+/* Field content */
+.card .field-set .field {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Input and textarea */
+.card .field-set input,
+.card .field-set textarea {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  color: #334155;
+  box-sizing: border-box;
+}
+
+.card .field-set input,
+.card .field-set textarea {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  color: #334155;
+  box-sizing: border-box;
+}
+
+.card .field-set textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.card .field-set .field {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+
+.card .field-set .field-value {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.card .field-set:focus-within {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.card .field-set:focus-within .icon {
+  background-color: #dbeafe;
+  color: #2563eb;
+  border-color: #3b82f6;
+}
+
+/* Hover effect */
+.card .field-set:hover {
+  border-color: #94a3b8;
+}
+
+/* Read-only field */
+.card .field-set .field-value {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  padding: 12px;
+  font-size: 14px;
+  color: #334155;
+  overflow-wrap: anywhere;
+}
+
+/* Title field inside header */
+.card .card-head .field-set {
+  flex: 1;
+  min-width: 0;
+  margin-bottom: 0;
+}
+
+/* Action buttons */
+.card .card-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card .card-btn button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.card .edit-btn {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.card .submit-btn {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+.card .delete-btn {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.card .edit-btn:hover {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+.card .submit-btn:hover {
+  background-color: #16a34a;
+  color: #fff;
+}
+
+.card .delete-btn:hover {
+  background-color: #dc2626;
+  color: #fff;
+}
+
+.card .card-btn button:active {
+  transform: scale(0.92);
+}
+
+.form-overlay {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  inset: 0;
+  overflow-y: auto;
+}
+
+.form-overlay .form {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  width: 35%;
+}
+
+.form-overlay .form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-overlay .form .form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.form-overlay .form .form-header button {
+  padding: 6px;
+  border: none;
+  background-color: #FE3406;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.form-overlay .form .form-header button:hover {
+  background-color: #ab2102;
+  cursor: pointer;
+}
+
+.form-overlay .form fieldset {
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-radius: 5px;
+  border: 1.4px solid #c1c0c0;
+
+}
+
+
+.form-overlay .form fieldset input,
+.form-overlay .form fieldset label input,
+.form-overlay .form fieldset textarea {
+  padding: 6px 10px;
+  border: 1px solid #575656;
+  border-radius: 5px;
+  width: 100%;
+  outline: none;
+}
+
+.form-overlay .form .btn-set {
+  display: flex;
+  gap: 10px;
+}
+
+.form-overlay .form .btn-set button {
+  padding: 5px 10px;
+}
+
+.form-overlay .form .btn-set .submit-btn{
+  background-color: #FE3406;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.form-overlay .form .btn-set .submit-btn:hover{
+  cursor: pointer;
+  background-color: #8c1b02;
+}
+
+.form-overlay .form .btn-set .reset-btn-btn{
+  background-color: #666565;
+  border: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.form-overlay .form .btn-set .reset-btn:hover{
+  cursor: pointer;
+}
+
+.error-lable{
+  color: #ff2f00;
+  font-size: 13px;
+  margin-top: -12px;
+}
+
+
+.loading-overlay {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  inset: 0;
+  overflow-y: auto;
+}
+
+.loading-overlay .loader{
+  width: 48px;
+  height: 48px;
+  border: 5px solid #e5e7eb;
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin 0.5s linear infinite;
+}
+
+@keyframes spinner {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@media screen and (max-width: 790px) {
+  .form-overlay .form {
+    width: 60%;
+  }
+}
+
+@media screen and (max-width: 462px) {
+  .form-overlay .form {
+    width: 90%;
+  }
+
+  .header .left img {
+    width: 80px;
+  }
+
+  .header .add-btn {
+    font-size: 10px;
+  }
+  .header .left h1 {
+    font-size: 20px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .header .left img {
+    width: 60px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .container .contents .card {
+    flex: 0 0 calc((100% - 10px) / 2);
+  }
+}
+
+@media (max-width: 600px) {
+  .container .contents .card {
+    flex: 0 0 100%;
+  }
+}
